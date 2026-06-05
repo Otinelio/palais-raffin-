@@ -1,0 +1,1 @@
+const e="22896181717";function a(t){return`https://wa.me/${e}?text=${encodeURIComponent(t)}`}function s(t=new Date){if(t.getDay()===1)return!1;const n=t.getHours();return n>=9&&n<24}export{s as i,a as w};

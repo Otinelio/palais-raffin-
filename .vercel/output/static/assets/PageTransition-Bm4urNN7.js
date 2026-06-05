@@ -1,0 +1,1 @@
+import{c as i,m as a}from"./proxy-5b-9pyir.js";import{j as o}from"./index-DArB14C-.js";const r=i("X",[["path",{d:"M18 6 6 18",key:"1bl5f8"}],["path",{d:"m6 6 12 12",key:"d8bk6v"}]]);function s({children:t}){return o.jsx(a.div,{initial:{opacity:0,y:20},animate:{opacity:1,y:0},exit:{opacity:0,y:-10},transition:{duration:.4,ease:"easeOut"},children:t})}export{s as P,r as X};
